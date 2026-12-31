@@ -6,9 +6,10 @@
 Yo 👋 My name is **Rauzzan Muhammad Fikri**
 > Developer & Network Engineering · Android / Linux Systems Tinkerer
 
-## 🚀 Open Source Highlights
-- 🛠️ **Official Contributor to [`tiann/iDroid`](https://github.com/tiann/iDroid)** — contributing Android panel lifecycle, audio/Bluetooth/haptics/graphics reliability fixes, and host regression tests.
-- 📱 **Maintainer of [`pikri-idroid-f6`](https://github.com/sntdashi/pikri-idroid-f6)** — personal iDroid fork tuned for POCO F6 (Snapdragon 8s Gen 3 / Adreno 735 / HyperOS 4) with LSE+ThinLTO `ikernel`, HyperOS 4 thermal guard, and custom Vulkan/video tweaks.
+## 🚀 Projects & Open Source
+- 🛠️ **Official Contributor to [`tiann/iDroid`](https://github.com/tiann/iDroid)** — Android panel lifecycle, audio/Bluetooth/haptics/graphics reliability fixes, `fwprep` Go tooling fixes, and automated host regression tests.
+- 📱 **Maintainer of [`pikri-idroid-f6`](https://github.com/sntdashi/pikri-idroid-f6)** — custom iDroid fork tuned for POCO F6 (Snapdragon 8s Gen 3 / Adreno 735 / HyperOS 4) with LSE+ThinLTO `ikernel`, Compose UI, HyperOS 4 thermal guard, and custom Vulkan/H.264 tweaks.
+- 🔗 **Creator of `HyperSuite`** *(private)* — Apple-grade 11-app Continuity ecosystem bridging Android 17 (HyperOS 4) & Arch Linux (Hyprland + Quickshell): `HyperUnlock`, `HyperPanel`, `HyperBridge`, `HyperDrop`, `HyperClip`, `HyperCam`, `HyperAudio`, `HyperPad`, `HyperRec`, `HyperPill`, `HyperFocus`, and `HyperKeys`.
 
 ## 🌐 Socials
 [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/rawrzn.bsky.social)
